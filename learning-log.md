@@ -320,3 +320,22 @@ This file records my daily AI-learning progress.
 ### Next steps
 - Complete Kaggle Pandas Lesson 6: Renaming and Combining.
 - Complete its exercise.
+
+## December 21, 2026
+
+### Completed
+- Kaggle Pandas Course
+- Lesson 6: Renaming and Combining
+- Completed Lesson 6 exercise
+- Completed the full Kaggle Pandas course
+
+### What I learned
+- Renaming columns and indexes
+- Combining data with concat(), join(), and merge()
+- Creating, reading, and selecting DataFrames
+- Using loc/iloc, grouping, sorting, and summary functions
+- Handling data types and missing values
+
+### Next steps
+- Build a small Pandas project.
+- Start Kaggle Intro to Machine Learning.
