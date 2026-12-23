@@ -339,3 +339,13 @@ This file records my daily AI-learning progress.
 ### Next steps
 - Build a small Pandas project.
 - Start Kaggle Intro to Machine Learning.
+
+## December 23, 2026
+
+### Completed
+- Created python-course-practice.ipynb
+- Built the Student Marks Manager mini project
+
+### Next steps
+- Build the Pandas student marks analysis notebook.
+- Start Kaggle Intro to Machine Learning.
