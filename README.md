@@ -43,7 +43,7 @@ My goal is to build a strong foundation in AI and eventually create useful proje
 - Takes marks as user input and validates that each mark is between 0 and 100.
 - Uses functions, lists, loops, conditional statements, and `zip()` to pair marks with grades.
 - Notebook: [`notebooks/student-marks-checker.ipynb`](notebooks/student-marks-checker.ipynb)
-- 
+- [Python Course Practice and Student Marks Manager](python-course-practice.ipynb)
 ## Learning log
 
 I update [`learning-log.md`](learning-log.md) after each study session.
