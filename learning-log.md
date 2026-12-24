@@ -349,3 +349,23 @@ This file records my daily AI-learning progress.
 ### Next steps
 - Build the Pandas student marks analysis notebook.
 - Start Kaggle Intro to Machine Learning.
+
+## December 24, 2026
+
+### Completed
+- Kaggle Intro to Machine Learning
+- Lesson 2: Basic Data Exploration
+- Completed Lesson 2 exercise
+
+### What I learned
+- The first step of any ML project is getting familiar with the data
+- Loading a CSV file into a Pandas DataFrame
+- Using describe() to see count, mean, std, min, max, and quartiles
+- Reading summary statistics to spot unusual values
+
+### Notes
+- This lesson reused my Pandas skills: read_csv() and summary functions.
+
+### Next steps
+- Complete Lesson 3: Your First Machine Learning Model.
+- Complete its exercise.
