@@ -369,3 +369,19 @@ This file records my daily AI-learning progress.
 ### Next steps
 - Complete Lesson 3: Your First Machine Learning Model.
 - Complete its exercise.
+
+## December 25, 2026
+
+### Completed
+- Kaggle Intro to Machine Learning
+- Lesson 3: Your First Machine Learning Model
+- Completed Lesson 3 exercise
+
+### What I learned
+- Selecting the prediction target (y)
+- Choosing features (X)
+- Building a model, fitting it to the data, and making predictions
+
+### Next steps
+- Lesson 4: Model Validation
+- Complete its exercise
