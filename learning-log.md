@@ -385,3 +385,20 @@ This file records my daily AI-learning progress.
 ### Next steps
 - Lesson 4: Model Validation
 - Complete its exercise
+
+## December 27, 2026
+
+### Completed
+- Kaggle Intro to Machine Learning
+- Lesson 4: Model Validation
+- Completed Lesson 4 exercise
+
+### What I learned
+- A model has to be evaluated, not just built
+- Mean Absolute Error (MAE) measures the average size of prediction errors
+- Testing on the same data used for training gives misleading results
+- Splitting data into training and validation sets with train_test_split
+
+### Next steps
+- Lesson 5: Underfitting and Overfitting
+- Complete its exercise
