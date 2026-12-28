@@ -402,3 +402,18 @@ This file records my daily AI-learning progress.
 ### Next steps
 - Lesson 5: Underfitting and Overfitting
 - Complete its exercise
+
+## December 28, 2026
+
+### Completed
+- Kaggle Intro to Machine Learning
+- Lesson 5: Underfitting and Overfitting
+- Completed Lesson 5 exercise
+
+### What I learned
+- Underfitting: the model is too simple to capture the pattern
+- Overfitting: the model memorizes noise in the training data
+- Model complexity must be balanced using validation data
+
+### Next steps
+- Lesson 6: Random Forests
