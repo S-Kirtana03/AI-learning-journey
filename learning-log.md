@@ -417,3 +417,18 @@ This file records my daily AI-learning progress.
 
 ### Next steps
 - Lesson 6: Random Forests
+
+## December 29, 2026
+
+### Completed
+- Kaggle Intro to Machine Learning
+- Lesson 6: Random Forests
+- Completed Lesson 6 exercise
+
+### What I learned
+- A random forest uses many decision trees and averages their predictions
+- It usually performs better than a single decision tree
+- It is a step up from basic models without needing much tuning
+
+### Next steps
+- Lesson 7: Machine Learning Competitions
