@@ -28,13 +28,15 @@ My goal is to build a strong foundation in AI and eventually create useful proje
 
 ## Completed courses
 
-- [x] Kaggle — Intro to Programming  
-  - Certificate earned  
-  - Topics: variables, functions, data types, conditional statements, and lists
+- [x] Kaggle — Intro to Programming
+- [x] Kaggle - Python  
+- [x] Kaggle - Pandas
+- [x] Kaggle - Intro to Machine Learning
 ## Certificates
 - [Kaggle Intro to Programming Certificate](certificates/kaggle-intro-to-programming-certificate.png)
 - [Kaggle Python Certificate](certificates/kaggle-python-certificate.png)
 - [Kaggle Pandas Certificate](certificates/kaggle-pandas-certificate.png)
+- [Kaggle Intro to Machine Learning](certificates/kaggle-intro-to-ml.md)
 
 ## Projects
 
