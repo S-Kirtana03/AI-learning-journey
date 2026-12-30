@@ -17,9 +17,9 @@ My goal is to build a strong foundation in AI and eventually create useful proje
 | Stage | Topic | Status |
 |---|---|---|
 | 1 | Python basics | Completed |
-| 2 | Python for data science | In progress |
-| 3 | Machine learning | Not started |
-| 4 | Deep learning | Not started |
+| 2 | Python for data science | Completed |
+| 3 | Machine learning | Completed |
+| 4 | Deep learning | In Progress |
 | 5 | NLP and transformers | Not started |
 | 6 | LLMs and generative AI | Not started |
 | 7 | Chatbots and RAG | Not started |
