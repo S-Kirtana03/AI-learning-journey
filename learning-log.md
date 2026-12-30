@@ -432,3 +432,19 @@ This file records my daily AI-learning progress.
 
 ### Next steps
 - Lesson 7: Machine Learning Competitions
+
+## December 30, 2026
+
+### Completed
+- Kaggle Intro to Machine Learning (all 7 lessons)
+- Lesson 7: Machine Learning Competitions
+
+### What I learned
+- How a Kaggle competition works
+- Training a model and making predictions on test data
+- Submitting predictions to a competition
+
+### Next steps
+- Add the course to README.md
+- Build a small ML project
+- Start the next course
